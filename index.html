@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Franco González Fuentes · Ingeniería Civil en Informática</title>
+  <meta name="description" content="Portafolio de Franco González Fuentes, estudiante de Ingeniería Civil en Informática en la UTFSM. C/C++, simulaciones físicas, programación competitiva y Linux.">
+  <meta name="theme-color" content="#0b0d10">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%230b0d10'/><text x='5' y='23' font-family='monospace' font-size='18' fill='%237ee787'>&gt;_</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <nav class="wrap nav" aria-label="Principal">
+      <a class="brand" href="#inicio">~/franco-wrnight</a>
+      <ul>
+        <li><a href="#proyectos">proyectos</a></li>
+        <li><a href="#skills">skills</a></li>
+        <li><a href="#demos">demos</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="inicio" class="wrap hero">
+      <p class="prompt"><span class="accent">$</span> whoami<span class="cursor" aria-hidden="true"></span></p>
+      <h1>Franco González Fuentes</h1>
+      <p class="subtitle">Ingeniería Civil en Informática · Universidad Técnica Federico Santa María</p>
+      <p class="bio">
+        Estudiante de segundo año en la UTFSM, Chile. Me interesan la programación de bajo nivel en C/C++,
+        las simulaciones físicas numéricas y la programación competitiva en Codeforces, Kattis y CSES.
+        Fuera de clases administro servidores Linux en casa con Debian, Docker y Tailscale.
+      </p>
+      <ul class="links">
+        <li><a class="btn" href="https://github.com/franco-wrnight" target="_blank" rel="noopener">GitHub</a></li>
+        <li><a class="btn" href="mailto:fgonzalefu@usm.cl">fgonzalefu@usm.cl</a></li>
+      </ul>
+    </section>
+
+    <section id="proyectos" class="wrap section">
+      <h2><span class="accent">01.</span> Proyectos</h2>
+      <div id="project-list" class="grid"></div>
+    </section>
+
+    <section id="skills" class="wrap section">
+      <h2><span class="accent">02.</span> Skills</h2>
+      <div id="skill-list" class="skills"></div>
+    </section>
+
+    <section id="demos" class="wrap section">
+      <h2><span class="accent">03.</span> Demos interactivas</h2>
+      <p class="muted">Campo vectorial 2D F(x, y) = (−y, x) − 0.3·(x, y). Mueve el cursor sobre el lienzo para ver el valor del campo.</p>
+      <figure class="canvas-box">
+        <canvas id="field-canvas" aria-label="Visualización de un campo vectorial 2D"></canvas>
+        <figcaption id="field-readout" class="readout">F(0.00, 0.00) = (0.00, 0.00)</figcaption>
+      </figure>
+    </section>
+  </main>
+
+  <footer class="wrap footer">
+    <p>© <span id="year">2026</span> Franco González Fuentes · HTML, CSS y JS sin frameworks</p>
+  </footer>
+</body>
+</html>
