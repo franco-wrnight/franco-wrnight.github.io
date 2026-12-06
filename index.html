@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Franco González Fuentes · Ingeniería Civil en Informática</title>
-  <meta name="description" content="Portafolio de Franco González Fuentes, estudiante de Ingeniería Civil en Informática en la UTFSM. C/C++, simulaciones físicas, programación competitiva y Linux.">
+  <title>Franco González Fuentes · Computer Engineering</title>
+  <meta name="description" content="Portfolio of Franco González Fuentes, Computer Engineering student at UTFSM. C/C++, physics simulations, competitive programming and Linux.">
   <meta name="theme-color" content="#0b0d10">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%230b0d10'/><text x='5' y='23' font-family='monospace' font-size='18' fill='%237ee787'>&gt;_</text></svg>">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -15,25 +15,31 @@
 </head>
 <body>
   <header class="topbar">
-    <nav class="wrap nav" aria-label="Principal">
-      <a class="brand" href="#inicio">~/franco-wrnight</a>
+    <nav class="wrap nav" aria-label="Main">
+      <a class="brand" href="#home">~/franco-wrnight</a>
       <ul>
-        <li><a href="#proyectos">proyectos</a></li>
-        <li><a href="#skills">skills</a></li>
-        <li><a href="#demos">demos</a></li>
+        <li><a href="#projects" data-i18n="nav.projects">projects</a></li>
+        <li><a href="#skills" data-i18n="nav.skills">skills</a></li>
+        <li><a href="#demos" data-i18n="nav.demos">demos</a></li>
+        <li>
+          <div class="lang" role="group" aria-label="Language">
+            <button type="button" data-lang="en" aria-pressed="true">EN</button>
+            <button type="button" data-lang="es" aria-pressed="false">ES</button>
+          </div>
+        </li>
       </ul>
     </nav>
   </header>
 
   <main>
-    <section id="inicio" class="wrap hero">
+    <section id="home" class="wrap hero">
       <p class="prompt"><span class="accent">$</span> whoami<span class="cursor" aria-hidden="true"></span></p>
       <h1>Franco González Fuentes</h1>
-      <p class="subtitle">Ingeniería Civil en Informática · Universidad Técnica Federico Santa María</p>
-      <p class="bio">
-        Estudiante de segundo año en la UTFSM, Chile. Me interesan la programación de bajo nivel en C/C++,
-        las simulaciones físicas numéricas y la programación competitiva en Codeforces, Kattis y CSES.
-        Fuera de clases administro servidores Linux en casa con Debian, Docker y Tailscale.
+      <p class="subtitle" data-i18n="hero.subtitle">Computer Engineering (Ingeniería Civil en Informática) · Universidad Técnica Federico Santa María</p>
+      <p class="bio" data-i18n="hero.bio">
+        Second-year student at UTFSM, Chile. I'm into low-level C/C++, numerical physics simulations and
+        competitive programming on Beecrowd, Codeforces, Kattis and CSES. Outside class I run Linux servers
+        at home with Debian, Docker and Tailscale.
       </p>
       <ul class="links">
         <li><a class="btn" href="https://github.com/franco-wrnight" target="_blank" rel="noopener">GitHub</a></li>
@@ -41,28 +47,56 @@
       </ul>
     </section>
 
-    <section id="proyectos" class="wrap section">
-      <h2><span class="accent">01.</span> Proyectos</h2>
+    <section id="projects" class="wrap section">
+      <h2><span class="accent">01.</span> <span data-i18n="projects.title">Projects</span></h2>
       <div id="project-list" class="grid"></div>
     </section>
 
     <section id="skills" class="wrap section">
-      <h2><span class="accent">02.</span> Skills</h2>
+      <h2><span class="accent">02.</span> <span data-i18n="skills.title">Skills</span></h2>
       <div id="skill-list" class="skills"></div>
     </section>
 
     <section id="demos" class="wrap section">
-      <h2><span class="accent">03.</span> Demos interactivas</h2>
-      <p class="muted">Campo vectorial 2D F(x, y) = (−y, x) − 0.3·(x, y). Mueve el cursor sobre el lienzo para ver el valor del campo.</p>
-      <figure class="canvas-box">
-        <canvas id="field-canvas" aria-label="Visualización de un campo vectorial 2D"></canvas>
-        <figcaption id="field-readout" class="readout">F(0.00, 0.00) = (0.00, 0.00)</figcaption>
-      </figure>
+      <h2><span class="accent">03.</span> <span data-i18n="demos.title">Interactive demos</span></h2>
+      <p class="muted" data-i18n="demos.intro">Particles advected through a 2D vector field with RK4. Pick a preset or write your own field.</p>
+
+      <div class="sim">
+        <figure class="canvas-box">
+          <div class="canvas-stack">
+            <canvas id="field-arrows" aria-hidden="true"></canvas>
+            <canvas id="field-particles" aria-label="2D vector field simulation"></canvas>
+          </div>
+          <figcaption id="field-readout" class="readout">F(0.00, 0.00) = (0.00, 0.00)</figcaption>
+        </figure>
+
+        <form id="field-form" class="controls" autocomplete="off">
+          <label>
+            <span data-i18n="demos.preset">Preset</span>
+            <select id="field-preset"></select>
+          </label>
+          <label>
+            <span>F<sub>x</sub>(x, y)</span>
+            <input id="field-fx" type="text" spellcheck="false">
+          </label>
+          <label>
+            <span>F<sub>y</sub>(x, y)</span>
+            <input id="field-fy" type="text" spellcheck="false">
+          </label>
+          <p class="hint" data-i18n="demos.hint">Allowed: x, y, numbers, + − * / ^, sin, cos, tan, exp, log, sqrt, abs, atan2, PI.</p>
+          <p id="field-error" class="error" role="alert"></p>
+          <div class="row">
+            <button type="submit" class="btn" data-i18n="demos.apply">Apply</button>
+            <button type="button" id="field-toggle" class="btn" data-i18n="demos.pause">Pause</button>
+            <button type="button" id="field-reset" class="btn" data-i18n="demos.reset">Reset particles</button>
+          </div>
+        </form>
+      </div>
     </section>
   </main>
 
   <footer class="wrap footer">
-    <p>© <span id="year">2026</span> Franco González Fuentes · HTML, CSS y JS sin frameworks</p>
+    <p>© <span id="year">2026</span> Franco González Fuentes · <span data-i18n="footer">Plain HTML, CSS and JS</span></p>
   </footer>
 </body>
 </html>
