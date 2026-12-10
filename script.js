@@ -57,7 +57,7 @@ const PROJECTS = [
 ];
 
 const SKILLS = [
-  { group: { en: "Languages", es: "Lenguajes" }, items: ["C", "C++", "Python", "x86-64 Assembly", "Bash"] },
+  { group: { en: "Languages", es: "Lenguajes" }, items: ["C", "C++", "Java", "Python", "x86-64 Assembly", "Bash"] },
   { group: { en: "Tools", es: "Herramientas" }, items: ["GCC", "GDB", "Makefiles", "LaTeX"] },
   { group: { en: "Infrastructure", es: "Infraestructura" }, items: ["Linux", "Docker", "Git"] },
 ];
@@ -65,11 +65,18 @@ const SKILLS = [
 /* Texts of the page itself (elements with data-i18n="key" in index.html). */
 const UI = {
   en: {
+    "nav.services": "services",
     "nav.projects": "projects",
     "nav.skills": "skills",
     "nav.demos": "demos",
     "hero.subtitle": "Computer Engineering (Ingeniería Civil en Informática) · Universidad Técnica Federico Santa María",
     "hero.bio": "Second-year student at UTFSM, Chile. I'm into low-level C/C++, numerical physics simulations and competitive programming on Beecrowd, Codeforces, Kattis and CSES. Outside class I run Linux servers at home with Debian, Docker and Tailscale.",
+    "services.title": "Services",
+    "services.tech.title": "Technical work",
+    "services.tech.text": "Diagnosis, maintenance, setup and repair of computers and their software.",
+    "services.recovery.title": "Data recovery",
+    "services.recovery.text": "Recovering files from drives with logical failures: deleted files, formatted or corrupted partitions and damaged file systems. Physically damaged drives are not handled.",
+    "services.contact": "Get in touch:",
     "projects.title": "Projects",
     "projects.repo": "→ view repository",
     "skills.title": "Skills",
@@ -87,11 +94,18 @@ const UI = {
     "doc.title": "Franco González Fuentes · Computer Engineering",
   },
   es: {
+    "nav.services": "servicios",
     "nav.projects": "proyectos",
     "nav.skills": "skills",
     "nav.demos": "demos",
     "hero.subtitle": "Ingeniería Civil en Informática · Universidad Técnica Federico Santa María",
     "hero.bio": "Estudiante de segundo año en la UTFSM, Chile. Me interesan la programación de bajo nivel en C/C++, las simulaciones físicas numéricas y la programación competitiva en Beecrowd, Codeforces, Kattis y CSES. Fuera de clases administro servidores Linux en casa con Debian, Docker y Tailscale.",
+    "services.title": "Servicios",
+    "services.tech.title": "Trabajo técnico",
+    "services.tech.text": "Diagnóstico, mantención, configuración y reparación de computadores y su software.",
+    "services.recovery.title": "Recuperación de datos",
+    "services.recovery.text": "Recupero archivos de discos con fallo lógico: archivos borrados, particiones formateadas o corruptas y sistemas de archivos dañados. No trabajo discos con daño físico.",
+    "services.contact": "Contacto:",
     "projects.title": "Proyectos",
     "projects.repo": "→ ver repositorio",
     "skills.title": "Skills",

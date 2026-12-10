@@ -18,6 +18,7 @@
     <nav class="wrap nav" aria-label="Main">
       <a class="brand" href="#home">~/franco-wrnight</a>
       <ul>
+        <li><a href="#services" data-i18n="nav.services">services</a></li>
         <li><a href="#projects" data-i18n="nav.projects">projects</a></li>
         <li><a href="#skills" data-i18n="nav.skills">skills</a></li>
         <li><a href="#demos" data-i18n="nav.demos">demos</a></li>
@@ -41,24 +42,46 @@
         competitive programming on Beecrowd, Codeforces, Kattis and CSES. Outside class I run Linux servers
         at home with Debian, Docker and Tailscale.
       </p>
+      <ul class="langs" aria-label="Programming languages">
+        <li><img src="assets/icons/c.svg" alt="" width="40" height="40"><span>C</span></li>
+        <li><img src="assets/icons/cpp.svg" alt="" width="40" height="40"><span>C++</span></li>
+        <li><img src="assets/icons/java.svg" alt="" width="40" height="40"><span>Java</span></li>
+      </ul>
       <ul class="links">
         <li><a class="btn" href="https://github.com/franco-wrnight" target="_blank" rel="noopener">GitHub</a></li>
         <li><a class="btn" href="mailto:fgonzalefu@usm.cl">fgonzalefu@usm.cl</a></li>
       </ul>
     </section>
 
+    <section id="services" class="wrap section">
+      <h2><span class="accent">01.</span> <span data-i18n="services.title">Services</span></h2>
+      <div class="grid">
+        <article class="card">
+          <span class="code">tech-support</span>
+          <h3 data-i18n="services.tech.title">Technical work</h3>
+          <p data-i18n="services.tech.text">Diagnosis, maintenance, setup and repair of computers and their software.</p>
+        </article>
+        <article class="card">
+          <span class="code">data-recovery</span>
+          <h3 data-i18n="services.recovery.title">Data recovery</h3>
+          <p data-i18n="services.recovery.text">Recovering files from drives with logical failures: deleted files, formatted or corrupted partitions and damaged file systems. Physically damaged drives are not handled.</p>
+        </article>
+      </div>
+      <p class="muted cta"><span data-i18n="services.contact">Get in touch:</span> <a href="mailto:fgonzalefu@usm.cl">fgonzalefu@usm.cl</a></p>
+    </section>
+
     <section id="projects" class="wrap section">
-      <h2><span class="accent">01.</span> <span data-i18n="projects.title">Projects</span></h2>
+      <h2><span class="accent">02.</span> <span data-i18n="projects.title">Projects</span></h2>
       <div id="project-list" class="grid"></div>
     </section>
 
     <section id="skills" class="wrap section">
-      <h2><span class="accent">02.</span> <span data-i18n="skills.title">Skills</span></h2>
+      <h2><span class="accent">03.</span> <span data-i18n="skills.title">Skills</span></h2>
       <div id="skill-list" class="skills"></div>
     </section>
 
     <section id="demos" class="wrap section">
-      <h2><span class="accent">03.</span> <span data-i18n="demos.title">Interactive demos</span></h2>
+      <h2><span class="accent">04.</span> <span data-i18n="demos.title">Interactive demos</span></h2>
       <p class="muted" data-i18n="demos.intro">Particles advected through a 2D vector field with RK4. Pick a preset or write your own field.</p>
 
       <div class="sim">
